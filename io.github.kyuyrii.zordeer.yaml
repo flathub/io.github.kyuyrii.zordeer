@@ -4,13 +4,14 @@ runtime: org.kde.Platform
 runtime-version: '6.11'
 command: zordeer
 separate-locales: false # translations
-base: com.riverbankcomputing.PyQt.BaseApp
+base: io.qt.PySide.BaseApp
 base-version: '6.11'
-cleanup-commands:
-  - /app/cleanup-BaseApp.sh
 build-options:
   env:
     - BASEAPP_REMOVE_WEBENGINE=1
+    - BASEAPP_DISABLE_NUMPY=1
+cleanup-commands:
+  - /app/cleanup-BaseApp.sh
 
 x-gl-version: &gl-version '1.4'
 x-gl-versions: &gl-versions 25.08;25.08-extra;1.4
@@ -91,14 +92,12 @@ modules:
     sources:
       - type: git
         url: https://github.com/Kyuyrii/Zordeer.git
-        tag: "11.2"
-        commit: a2e0929aec8d389fee5bebfa9abbb2f07d26c8d2
+        tag: "13.0"
+        commit: d8b51cbd5d40dbd4143aa02e345d48fab4451598
     build-commands:
       - make install PREFIX=/app
     modules:
-      - modules/python3-psutil.yaml
-      - modules/python3-requests.yaml
-      - modules/python3-tomlkit.yaml
+      - modules/python3-jeepney.yaml
 
   - name: bundle-setup
     buildsystem: simple
