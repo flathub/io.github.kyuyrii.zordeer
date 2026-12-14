@@ -92,8 +92,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Kyuyrii/Zordeer.git
-        tag: "15.1"
-        commit: f12a53bb1d6e9243c3150846ff29a8935d513d09
+        tag: "16.0"
+        commit: cb8bc4bf5d2349b000a2376ee215d72ede3fb4f5
     build-commands:
       - make install PREFIX=/app
     modules:
