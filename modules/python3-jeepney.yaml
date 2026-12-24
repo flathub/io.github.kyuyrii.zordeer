@@ -1,4 +1,4 @@
-# Generated with flatpak-pip-generator --runtime=org.kde.Sdk//6.11 --yaml jeepney
+# Generated with flatpak-pip-generator --runtime=org.kde.Sdk//6.12 --yaml jeepney
 name: python3-jeepney
 buildsystem: simple
 build-commands:
