@@ -1,11 +1,11 @@
 app-id: io.github.kyuyrii.zordeer
 sdk: org.kde.Sdk
 runtime: org.kde.Platform
-runtime-version: '6.11'
+runtime-version: '6.12'
 command: zordeer
 separate-locales: false # translations
 base: io.qt.PySide.BaseApp
-base-version: '6.11'
+base-version: '6.12'
 build-options:
   env:
     - BASEAPP_REMOVE_WEBENGINE=1
@@ -92,8 +92,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/Kyuyrii/Zordeer.git
-        tag: "19.2"
-        commit: 7676dc34459367a89f696cb83feb8a80d1016b5b
+        tag: "19.3"
+        commit: 353b3bf59f3d6834912fb3588756ce29811fd66d
     build-commands:
       - make install PREFIX=/app
     modules:
